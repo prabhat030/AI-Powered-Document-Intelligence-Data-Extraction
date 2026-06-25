@@ -1,0 +1,13 @@
+streamlit
+google-generativeai
+pandas
+openpyxl
+python-dotenv
+matplotlib
+streamlit-authenticator
+cryptography
+qrcode[pil]
+pillow
+scikit-learn
+numpy
+pyotp

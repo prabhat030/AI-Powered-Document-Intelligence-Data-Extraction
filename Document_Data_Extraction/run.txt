@@ -1,0 +1,4 @@
+C:/Users/gaura/AppData/Local/Programs/Python/Python39/python.exe -m streamlit run c:/Users/gaura/OneDrive/Desktop/invoice_app_2/invoice_app_2/invoice_app/app.py --server.port 8501
+
+---2nd---option
+C:/Users/gaura/AppData/Local/Programs/Python/Python39/python.exe -m streamlit run app.py
